@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Two Bible verses a day at the side of your view on Meta Ray-Ban Display glasses.">
+<meta name="mrbd-web-app-capable" content="yes">
+<meta name="application-name" content="Daily Verse">
+<title>Daily Verse</title>
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- One control: Select shows the other verse, left and right move the column. -->
+<button id="hud" type="button">
+  <span id="time"></span>
+  <span id="verse">
+    <span id="text"></span>
+    <span id="ref"></span>
+  </span>
+</button>
+<script src="verses.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

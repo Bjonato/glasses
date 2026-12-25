@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gloamdeep</title>
+<meta name="claude:search" content="Gloamdeep is a first-person dungeon crawler. Glowing cartoon monsters float in front of you on a black see-through background; you turn to face them, strike, block and pick doors through three floors to a dragon. Sized for a 600 by 600 smart-glasses display, and playable with arrow keys, a mouse or touch. Also known as a roguelike or room crawler.">
+<meta name="description" content="A first-person dungeon crawler for display glasses.">
+<meta name="mrbd-web-app-capable" content="yes">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+/* Black is see-through on the glasses, so the page stays pure black. */
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000;color:#fff;font:700 24px/1.25 ui-rounded,"SF Pro Rounded",Nunito,system-ui,sans-serif}
+body{display:grid;place-items:center}
+#stage{position:relative;width:600px;height:600px;flex:none;overflow:hidden;user-select:none;-webkit-user-select:none}
+canvas{position:absolute;inset:0;width:600px;height:600px;outline:0}
+#say{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#menu{position:absolute;inset:0;padding:0 24px 26px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center}
+#menu h1{font-size:64px;line-height:1;margin:0;font-weight:800}
+#menu p{margin:12px 0 20px;color:#e4e6eb;max-width:520px;white-space:pre-line}
+#btns{display:flex;gap:14px}
+button{font:inherit;height:88px;min-width:164px;padding:0 24px;border-radius:26px;border:4px solid #5c5478;background:#1f1b2e;color:#fff;cursor:pointer}
+button:focus{outline:0;background:#ffc857;border-color:#fff;color:#1a1200}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main id="stage">
+  <canvas id="c" width="600" height="600" tabindex="-1" aria-label="Dungeon view"></canvas>
+  <div id="say" role="status"></div>
+  <section id="menu"><h1 id="title">Gloamdeep</h1><p id="sub"></p><div id="btns"></div></section>
+</main>
+<script src="rules.js"></script>
+<script src="art.js"></script>
+<script src="hands.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

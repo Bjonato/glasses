@@ -17,7 +17,9 @@ h2 { font-size: 22px; }
 .add { display: block; margin: 14px 0; padding: 15px; border-radius: 12px; background: #fff; color: #111; font-weight: 600; text-align: center; text-decoration: none; }
 .add:focus-visible { outline: 3px solid #ffd27a; outline-offset: 3px; }
 img { display: block; width: 100%; max-width: 260px; background: #fff; padding: 14px; border-radius: 12px; image-rendering: pixelated; }
-.help { margin-top: 44px; }
+ol { margin-top: 12px; padding-left: 24px; }
+li { margin-top: 6px; }
+.help { margin-top: 32px; }
 .help a { color: #ffd27a; }
 .url { color: #fff; user-select: all; -webkit-user-select: all; overflow-wrap: anywhere; }
 </style>
@@ -25,8 +27,18 @@ img { display: block; width: 100%; max-width: 260px; background: #fff; padding: 
 <body>
 <main>
 <h1>Add to my glasses</h1>
-<p><strong>Try this first:</strong> open this page on a computer, put your glasses on, look at a code and say &ldquo;Hey Meta, scan this QR code&rdquo;. Then confirm on the glasses.</p>
-<p>The buttons open the Meta AI app on your phone instead. If it says &ldquo;Developer mode required&rdquo;, see the bottom of this page.</p>
+<ol>
+<li>Update your glasses to v131 or later, and update the Meta AI app.</li>
+<li>In the Meta AI app, go to Device settings &gt; Apps &gt; Manage, scroll to the bottom and tap <strong>Add a shortcut</strong>.</li>
+<li>Paste one of these links:</li>
+</ol>
+<p class="url">https://bjonato.github.io/glasses/hud/</p>
+<p class="url">https://bjonato.github.io/glasses/gloamdeep/</p>
+<section class="help">
+<h2>Other ways</h2>
+<p><strong>Codes:</strong> open this page on a computer, look at a code with your glasses on and say &ldquo;Hey Meta, scan this QR code&rdquo;.</p>
+<p><strong>Buttons:</strong> these need Developer Mode, which Meta only allows for <a href="https://wearables.developer.meta.com/docs/develop/verification/">verified developer accounts</a>. After verifying, connect your personal Meta account under Team &gt; Members &gt; Connect, then tap the version number five times in Settings &gt; App info.</p>
+</section>
 <div class="apps">
 <section>
 <h2>Daily Verse</h2>
@@ -41,13 +53,6 @@ img { display: block; width: 100%; max-width: 260px; background: #fff; padding: 
 <img src="add/gloamdeep.png" alt="QR code to add Gloamdeep">
 </section>
 </div>
-<section class="help">
-<h2>&ldquo;Developer mode required&rdquo;?</h2>
-<p><strong>Without Developer Mode:</strong> update the glasses to v131 or later and update the Meta AI app. Then look for <strong>Add a shortcut</strong> at the bottom of Device settings &gt; Apps &gt; Manage, and paste one of these:</p>
-<p class="url">https://bjonato.github.io/glasses/hud/</p>
-<p class="url">https://bjonato.github.io/glasses/gloamdeep/</p>
-<p><strong>With Developer Mode:</strong> in the Meta AI app, go to Settings &gt; App info, tap the version number five times, then turn on the Developer Mode switch. Since December 9, 2026, Meta only allows this for <a href="https://wearables.developer.meta.com/docs/develop/verification/">verified developer accounts</a>, which takes a photo ID and a selfie.</p>
-</section>
 </main>
 </body>
 </html>

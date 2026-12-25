@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Add these web apps to Meta Ray-Ban Display glasses.">
+<title>Add to my glasses</title>
+<link rel="icon" type="image/png" href="hud/icon.png">
+<style>
+* { box-sizing: border-box; margin: 0; }
+body { background: #111; color: #fff; font: 18px/1.45 system-ui, sans-serif; padding: 28px 20px 40px; }
+main { max-width: 720px; margin: auto; }
+h1 { font-size: 28px; line-height: 1.2; }
+p { color: #ccc; margin-top: 8px; }
+.apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 36px; margin-top: 28px; }
+h2 { font-size: 22px; }
+.add { display: block; margin: 14px 0; padding: 15px; border-radius: 12px; background: #fff; color: #111; font-weight: 600; text-align: center; text-decoration: none; }
+.add:focus-visible { outline: 3px solid #ffd27a; outline-offset: 3px; }
+img { display: block; width: 100%; max-width: 260px; background: #fff; padding: 14px; border-radius: 12px; image-rendering: pixelated; }
+</style>
+</head>
+<body>
+<main>
+<h1>Add to my glasses</h1>
+<p>On your phone, tap a button to open the Meta AI app. On a computer, scan the code with your phone's camera.</p>
+<div class="apps">
+<section>
+<h2>Daily Verse</h2>
+<p>Two Bible verses a day.</p>
+<a class="add" href="fb-viewapp://web_app_deep_link?appName=Daily%20Verse&amp;appUrl=https%3A%2F%2Fbjonato.github.io%2Fglasses%2Fhud%2F">Add Daily Verse</a>
+<img src="add/hud.png" alt="QR code to add Daily Verse">
+</section>
+<section>
+<h2>Gloamdeep</h2>
+<p>The dungeon crawler.</p>
+<a class="add" href="fb-viewapp://web_app_deep_link?appName=Gloamdeep&amp;appUrl=https%3A%2F%2Fbjonato.github.io%2Fglasses%2Fgloamdeep%2F">Add Gloamdeep</a>
+<img src="add/gloamdeep.png" alt="QR code to add Gloamdeep">
+</section>
+</div>
+</main>
+</body>
+</html>
